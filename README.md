@@ -137,6 +137,23 @@ Fill rates on a 17,881-job test run (`admin`, all of Indonesia): id, title, comp
 
 Store page: https://apify.com/rel8ble/jobstreet-jobsdb-scraper
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [SEEK Jobs Scraper & API - Australia & NZ Jobs, Salaries](https://apify.com/rel8ble/seek-jobs-scraper) ([Python/Node examples](https://github.com/Rel8ble/seek-jobs-scraper-python))
+- [Remote Jobs Scraper & Aggregator - Remote OK, WWR, Himalayas](https://apify.com/rel8ble/remote-jobs-aggregator) ([Python/Node examples](https://github.com/Rel8ble/remote-jobs-scraper-python))
+- [ATS Jobs API & Scraper - Greenhouse, Lever, Workday, Ashby](https://apify.com/rel8ble/ats-job-boards-scraper) ([Python/Node examples](https://github.com/Rel8ble/greenhouse-lever-ashby-jobs-scraper-python))
+- [Oracle HCM & Eightfold Jobs Scraper - Rippling, Jobvite, Gem](https://apify.com/rel8ble/enterprise-ats-jobs-scraper)
+- [Dice.com Jobs Scraper - US Tech Jobs, Salaries & Skills API](https://apify.com/rel8ble/dice-jobs-scraper)
+- [Reed.co.uk Jobs Scraper - UK Jobs, Salaries & Recruiters API](https://apify.com/rel8ble/reed-jobs-scraper)
+- [XING Jobs Scraper - DACH Job Ads, Salaries & Hiring API](https://apify.com/rel8ble/xing-jobs-scraper)
+- [Welcome to the Jungle Scraper & API - WTTJ Jobs, Salaries](https://apify.com/rel8ble/welcome-to-the-jungle-scraper)
+- [Y Combinator Scraper & API - YC Companies & Founders](https://apify.com/rel8ble/yc-companies-scraper) ([Python/Node examples](https://github.com/Rel8ble/yc-companies-api-python))
+- [Website Contact Details Scraper & Email Extractor - Phones](https://apify.com/rel8ble/website-contact-extractor) ([Python/Node examples](https://github.com/Rel8ble/website-contact-scraper-python))
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## License
 
 MIT for the code in this repo. The actor itself is a paid service on Apify.
