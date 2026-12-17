@@ -37,7 +37,7 @@ run = client.actor(ACTOR_ID).call(run_input={
     "maxItems": 0,          # everything; deep search goes past the sites' 550 cap
     "includeDetails": False,
 })
-jobs = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+jobs = list(client.dataset(run.default_dataset_id).iterate_items())
 jobs = [j for j in jobs if j.get("id")]   # drop the RUN_SUMMARY row if present
 print(f"{len(jobs)} ads in the last {DAYS} days on {country} for {queries}\n")
 

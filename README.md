@@ -17,7 +17,7 @@ It reads the same JSON the websites load, over plain HTTP (no browser, no login)
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -32,7 +32,7 @@ run = client.actor("rel8ble/jobstreet-jobsdb-scraper").call(run_input={
     "maxItems": 200,
 })
 
-for job in client.dataset(run["defaultDatasetId"]).iterate_items():
+for job in client.dataset(run.default_dataset_id).iterate_items():
     print(job["company"], "|", job["title"], "|", job["location"], "|", job.get("salaryText"))
 ```
 
